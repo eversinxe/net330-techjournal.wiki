@@ -37,5 +37,24 @@ Open up Packet Tracer and drag the following onto the workspace:
 
 SUBMIT: Screenshot of Details of a HTTP packet
 
+![image](https://user-images.githubusercontent.com/45649109/106528970-aaaa1c80-64b7-11eb-9f12-06fcb8410afe.png)
+
+## Traffic Analysis in Packet Tracer
+
+1. Go into "Simulation Mode" in Packet Tracer (stopwatch on lower right)
+
+2. From Laptop - open up "web Browser" on Laptop Desktop
+
+3. Enter the IP address of server and hit "go"
+
+4. Use Capture/Forward to send to packets hop-by-hop
+
+5. Complete the TCP Handshake and the HTTP Request
+
+6. Review Packet Details under the Simulation Panel
+
+SUBMIT: Screenshot of Details of a HTTP packet
+
+
 
 
