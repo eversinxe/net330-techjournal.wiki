@@ -23,3 +23,27 @@
 - "Counseling" VLAN used by mental health practice (150 IPs)
 
 Subnet Table should look like something below:
+
+![image](https://user-images.githubusercontent.com/45649109/109038485-c7420a80-7699-11eb-8f07-6c79fde7074b.png)
+
+
+### 2. Design the network in Packet Tracer:
+
+- Create Border/Distribution, Core, and Edge boundaries
+
+- NOTE: we will be using 1 Distribution are in this lab for simplicity - and the single Distribution - Switch/Router is also the Border Router
+
+- Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing):
+    - use 2960's
+
+- Core: North-Core, South-Core, and Data-Center-Core switches
+    - use 2960's
+
+- Add 2 servers to the core - one will be for DNS and one for DHCP
+
+- Border/Distribution: Hospital Router 
+    - Use 3560 Multilayer Switch
+
+Workspace should look something like this:
+
+
