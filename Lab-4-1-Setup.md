@@ -46,4 +46,50 @@ Subnet Table should look like something below:
 
 Workspace should look something like this:
 
+![image](https://user-images.githubusercontent.com/45649109/109039080-636c1180-769a-11eb-95e6-962d533cd25c.png)
 
+
+
+## II. Build
+
+### 1. Configure Hospital Router
+
+- Enable Routing
+
+- Add VLANs to Router
+
+- Add IP addresses to VLAN interfaces
+
+in CLI type the following commands
+
+    # enable 
+    # int vlan 10 (number changes each time)
+    # ip address 10.16.0.0 255.255.255.0 (IP and subnet changes each time)
+    # no shutdown
+
+- Configure trunk ports to connect to core switches
+
+
+### 2. Configure North-Core Switch (can copy to South Later)
+
+- Add VLANS
+
+- Configure trunk ports to connect the Core Switch to router and Core Switch to edge switch
+
+
+### 3. Configure North Wing Edge Switch (can copy to South later)
+
+- Assign 6 ports to Clinic
+
+- Assign 4 ports to Visitor
+
+- Assign 6 ports to Office
+
+- Configure trunk port to connect core switch
+
+
+### 4. Configure Data-Center-Core switch
+
+- Only uses VLAN 1 (so minimal config required)
+
+- Connect Data-Center-Core to Router (Trunk not required on either side)
