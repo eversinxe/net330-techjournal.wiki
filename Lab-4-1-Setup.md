@@ -124,6 +124,14 @@ Type the following commands on the border server:
 
 - SCREENSHOT: North PC pinging South PC
 
+    - ![image](https://user-images.githubusercontent.com/45649109/109223113-31d17400-7788-11eb-988f-9d8e595aa31b.png)
 
 
+### 7. Configure DNS
+
+- Assign appropriate IP address to the DNS server
+
+- Connect to Data-Center-Core
+
+- Enable DNS services
 
