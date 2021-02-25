@@ -93,3 +93,18 @@ in CLI type the following commands
 - Only uses VLAN 1 (so minimal config required)
 
 - Connect Data-Center-Core to Router (Trunk not required on either side)
+
+
+### 5. Configure DHCP Server 
+
+- Assign DHCP server proper address
+
+- Create DHCP pools for the client VLANs
+
+    - 
+
+- Remember to turn DHCP Service "On" in the PT services window
+
+- Connect server to Data Center Core switch
+
+- To get DHCP working - don't forget "Helper"
