@@ -62,6 +62,7 @@ Workspace should look something like this:
 
 in CLI type the following commands
 
+    # ip routing 
     # enable 
     # int vlan 10 (number changes each time)
     # ip address 10.16.0.0 255.255.255.0 (IP and subnet changes each time)
@@ -101,10 +102,28 @@ in CLI type the following commands
 
 - Create DHCP pools for the client VLANs
 
-    - 
+    - ![image](https://user-images.githubusercontent.com/45649109/109220112-870c8600-7786-11eb-8717-d125bc27bae4.png)
+
 
 - Remember to turn DHCP Service "On" in the PT services window
 
 - Connect server to Data Center Core switch
 
 - To get DHCP working - don't forget "Helper"
+
+Type the following commands on the border server:
+
+    # interface vlan 10 (changes each set up)
+    # ip helper-address 10.16.0.2 (DOES NOT CHANGE)
+
+### 6. Configure clients in North Wing Edge
+
+- You should now have DHCP working so it should be easy
+
+- Make sure connecting to the correct ports for the VLAN
+
+- SCREENSHOT: North PC pinging South PC
+
+
+
+
